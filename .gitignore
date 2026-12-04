@@ -1,0 +1,15 @@
+# make.fun build artifacts — never committed
+kit/
+competition.json
+competition_raw.json
+requirements.json
+kit.tar.gz
+transcripts.tar.gz
+bundle.tar.gz
+SUBMIT.md
+entry.txt
+
+# local scratch
+*.pyc
+__pycache__/
+.output/
